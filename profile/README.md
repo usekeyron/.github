@@ -1,6 +1,6 @@
 # Keyron
 
-An open source organization building [...]. Our goal is [one sentence: what is Keyron for?].
+An open source.
 
 ## Our Projects
 
