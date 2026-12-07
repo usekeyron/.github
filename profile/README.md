@@ -6,7 +6,7 @@ An open source.
 
 | Project | Description | Language | Status |
 |---|---|---|---|
-| [keyron](https://github.com/usekeyron/keyron) | [Short description of the main project] | [Language] | Active |
+| [procwatch](https://github.com/usekeyron/procwatch) | soon description | C | Active |
 
 ## How to Contribute
 
